@@ -96,6 +96,16 @@ const config = {
   projects: [
     {
       id: 1,
+      title: "Deportivo.ma",
+      category: "E-commerce / Web App",
+      technologies: "Magento 2, Hyvä, PHP, Tailwind CSS, Alpine.js",
+      link: "https://deportivo.ma",
+      previewPages: ["https://deportivo.ma"],
+      description:
+        "A complete redesign and rebuild of Deportivo.ma, a Moroccan sports retail store, on Magento 2 with the Hyvä front-end. Designed and developed solo, from A to Z, for a fast, lightweight and mobile-first shopping experience that makes the catalog easy to browse and convert.",
+    },
+    {
+      id: 2,
       title: "POSTURE",
       category: "Full Stack / Web App",
       technologies: "Next.js, TypeScript, Express, Prisma, PostgreSQL, Tailwind CSS",
@@ -112,7 +122,17 @@ const config = {
         "A landing page for a luxury Pilates studio in Harhoura, Rabat, with an exclusive 'Founding Members' waitlist and a multi-step wellness quiz that qualifies leads before opening. Next.js front-end with a separate Express + Prisma API, JWT + Google OAuth auth, and bilingual (FR/EN) content.",
     },
     {
-      id: 2,
+      id: 3,
+      title: "KinaDB",
+      category: "Data / Web App",
+      technologies: "Next.js", // TODO: complète la stack (TypeScript, Tailwind, DB, API...)
+      link: "https://kinadb.com",
+      previewPages: ["https://kinadb.com"],
+      description:
+        "A searchable kinase structure and drug database: 8,626 structures covering 293 human and mouse kinases and 85 kinase-inhibitor drugs, sourced from PDB, UniProt and KLIFS. Features structure browsing, an Active / Inactive activation-state classification powered by a geometry-based model, a kinome family tree, AlphaFold models and downloadable data through an API.",
+    },
+    {
+      id: 4,
       title: "Barber Co.",
       category: "Full Stack / Web App",
       technologies: "Next.js, TypeScript, Supabase, Calendly, Tailwind CSS, shadcn/ui",
@@ -129,7 +149,7 @@ const config = {
         "A premium men's barbershop site in Rabat — signature services, client reviews and online booking through an integrated Calendly flow, with content managed in Supabase. A bold black-and-gold identity built to convert visitors into booked appointments.",
     },
     {
-      id: 3,
+      id: 5,
       title: "Barber Plus",
       category: "Full Stack / Web App",
       technologies: "Next.js, TypeScript, Supabase, Calendly, Tailwind CSS",
@@ -146,7 +166,7 @@ const config = {
         "A men's barbershop in Hay Riad, Rabat, with a full service menu, transparent pricing and online booking. Services and prices are driven from a single Supabase source, so the menu and pricing always stay in sync.",
     },
     {
-      id: 4,
+      id: 6,
       title: "CIRACbot",
       category: "AI / Chatbot",
       technologies: "Python, Flask, Jinja2, JavaScript",
@@ -166,18 +186,18 @@ const config = {
       title: "FRONTEND",
       description: "Modern, interactive web interfaces",
       details:
-        "Responsive, performant UIs with React, Next.js and TypeScript, styled with Tailwind CSS and Framer Motion.",
+        "Responsive, performant UIs with React, Next.js and TypeScript, styled with Tailwind CSS and Framer Motion. Magento storefronts built with Hyvä.",
       tools: [
-        "React", "Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "JavaScript",
+        "React", "Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "JavaScript", "Hyvä",
       ],
     },
     design: {
       title: "BACKEND",
       description: "APIs, databases & server logic",
       details:
-        "REST APIs, auth and data layers with Python (Flask), Node.js/Express, PostgreSQL and Prisma, shipped with Docker.",
+        "REST APIs, auth and data layers with Python (Flask), Node.js/Express, PostgreSQL and Prisma, shipped with Docker. E-commerce back-ends on Magento 2 (PHP).",
       tools: [
-        "Python", "Flask", "Node.js", "Express", "PostgreSQL", "Docker",
+        "Python", "Flask", "Node.js", "Express", "PostgreSQL", "Docker", "PHP", "Magento 2",
       ],
     },
   },
