@@ -1,48 +1,39 @@
-# Adam Ezziyara — Full-Stack Developer
+# AE Agency — Web Development Agency
 
-> Full-Stack Developer based in Rabat, Morocco. I design and build modern, fast
-> websites and web applications with React, Next.js, TypeScript, Node.js,
-> PostgreSQL and Supabase. Available for freelance projects (locally in Rabat &
-> Casablanca, and remotely worldwide) under the name AE Agency.
+> AE Agency is a web development studio based in Rabat, Morocco. We design and
+> build modern, fast websites and web applications with React, Next.js,
+> TypeScript, Node.js, PostgreSQL and Supabase, for clients in Rabat,
+> Casablanca and remotely worldwide.
 
 ## About
-- Name: Adam Ezziyara (Ezziyara Adam)
-- Role: Full-Stack Developer — Frontend & Backend
-- Studio: AE Agency
+- Agency: AE Agency
+- Services: Websites, web applications, e-commerce (Magento 2 / Hyvä), APIs and back-ends
 - Location: Rabat, Morocco — serving Rabat, Casablanca and remote/worldwide
-- Languages: Arabic (native), French (fluent), English (advanced)
-- Education: Bachelor's in Computer Systems Engineering (SupMTI Rabat, 2026);
-  Specialized Technician in Full-Stack Digital Development (OFPPT ISTA NTIC, 2023–2025)
+- Languages: Arabic, French, English
 - Frontend: React, Next.js, TypeScript, JavaScript, Tailwind CSS, Framer Motion
 - Backend: Node.js, Express, Python, Flask, PostgreSQL, Prisma, Supabase
 - Tooling: Git, Docker, Vercel, Figma
 
 ## Pages
-- [Home](https://ae-agency.vercel.app/): intro, skills, career and contact
-- [My Works](https://ae-agency.vercel.app/myworks): all projects
+- [Home](https://ae-agency.vercel.app/): agency intro, services, process and contact
+- [Our Works](https://ae-agency.vercel.app/myworks): all projects
 - [Play](https://ae-agency.vercel.app/play): a chess game vs a Stockfish engine
 
 ## Projects
+- Deportivo.ma — Complete redesign and rebuild of a Moroccan sports retail store on
+  Magento 2 with the Hyvä front-end. Live: https://deportivo.ma
 - POSTURE — Luxury Pilates studio landing page in Rabat, with a Founding-Members
   waitlist and a multi-step wellness quiz. Next.js, TypeScript, Express, Prisma,
   PostgreSQL. Live: https://posture-life.com/
+- KinaDB — Searchable kinase structure and drug database. Live: https://kinadb.com
 - Barber Co. — Premium men's barbershop site in Rabat with online booking via
-  Calendly and Supabase-managed content. Next.js, TypeScript, Supabase.
-  Live: https://barber-coo.vercel.app/
+  Calendly and Supabase-managed content. Live: https://barber-coo.vercel.app/
 - Barber Plus — Barbershop in Hay Riad, Rabat with a full service menu,
-  transparent pricing and online booking. Next.js, TypeScript, Supabase.
-  Live: https://barberplus-bay.vercel.app/
-- CIRACbot — Intelligent banking chatbot (multi-profile: User, Client, Agent)
-  built during an internship at Kavaa Global Services. Python, Flask, Jinja2.
-
-## Experience
-- Full-Stack Developer — Freelance (2025 – present), Rabat
-- Frontend Developer Intern — Kavaa Global Services (2025), Rabat
-- Stock Manager — Deportivo.ma (2023 – 2025), Rabat
+  transparent pricing and online booking. Live: https://barberplus-bay.vercel.app/
+- CIRACbot — Intelligent banking chatbot (multi-profile: User, Client, Agent).
+  Python, Flask, Jinja2.
 
 ## Contact
 - Email: ez.adam10@gmail.com
 - Phone: +212 639 559454
-- LinkedIn: https://www.linkedin.com/in/adam-ezziyara-7089092a7
-- GitHub: https://github.com/CodeWithAdaaaam
 - Google Business: https://share.google/AF5As6Hk4TW9KZsBw

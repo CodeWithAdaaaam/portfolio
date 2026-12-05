@@ -1,6 +1,5 @@
-// Thin wrapper around the Stockfish web worker (served as /redoxchess.js).
+// Thin wrapper around the Stockfish web worker (served as /stockfish.js).
 // Speaks UCI: sends "uci"/"isready" and reads "bestmove <move>" responses.
-// Faithful reconstruction from the recovered Play chunk.
 export default class ChessEngine {
   constructor() {
     this.engine = null;
@@ -14,7 +13,7 @@ export default class ChessEngine {
 
   async init() {
     return new Promise((resolve) => {
-      this.engine = new Worker("/redoxchess.js");
+      this.engine = new Worker("/stockfish.js");
       this.engine.onmessage = (e) => {
         const msg = e.data;
         if (msg === "readyok") {

@@ -11,7 +11,7 @@ export default function LandingSection({ children }) {
     <div className="landing-section" id="landingDiv">
       <div className="landing-container">
         <div className="landing-intro">
-          <h2>Hello! I'm</h2>
+          <h2>Hello! We're</h2>
           <h1>
             {firstName.toUpperCase()} <br />
             {lastName && <span>{lastName.toUpperCase()}</span>}
@@ -19,16 +19,16 @@ export default function LandingSection({ children }) {
         </div>
         <div className="mobile-hero">
           <div className="mobile-hero-glow">
-            <img src="/images/logo-ae.png" alt="Adam Ezziyara logo" />
+            <img src="/images/logo-ae.png" alt="AE Agency logo" />
           </div>
         </div>
         <div className="landing-info">
           <h3>A</h3>
           <h2 className="landing-info-h2">
-            <div className="landing-h2-1">Full-Stack Developer</div>
+            <div className="landing-h2-1">Web Development Agency</div>
           </h2>
           <h2>
-            <div className="landing-h2-info">Frontend Developer</div>
+            <div className="landing-h2-info">Websites &amp; Web Apps</div>
           </h2>
         </div>
       </div>

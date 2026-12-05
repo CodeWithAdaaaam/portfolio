@@ -4,14 +4,12 @@ import LivePreview from "../components/LivePreview";
 import SEO from "../components/SEO";
 import "../styles/MyWorks.css";
 
-// Faithful reconstruction from the recovered MyWorks chunk (the original source
-// was re-downloaded from the live site and de-minified).
 export default function MyWorks() {
   return (
     <div className="myworks-page">
       <SEO
-        title="Projects — Adam Ezziyara | Full-Stack Developer"
-        description="Selected web projects by Adam Ezziyara: POSTURE (luxury Pilates studio), Barber Co., Barber Plus and CIRACbot — built with React, Next.js, TypeScript, Node.js and Supabase."
+        title="Our Projects — AE Agency | Web Development Agency"
+        description="Selected web projects by AE Agency: POSTURE (luxury Pilates studio), Barber Co., Barber Plus and CIRACbot — built with React, Next.js, TypeScript, Node.js and Supabase."
         path="/myworks"
       />
       <div className="myworks-header">
@@ -21,7 +19,7 @@ export default function MyWorks() {
         <h1>
           All <span>Works</span>
         </h1>
-        <p>A collection of all my projects and creations</p>
+        <p>A collection of all our projects and creations</p>
       </div>
       <div className="myworks-grid">
         {config.projects.map((project, i) => (

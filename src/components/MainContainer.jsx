@@ -33,8 +33,8 @@ export default function MainContainer({ children }) {
   return (
     <div className="container-main">
       <SEO
-        title="Adam Ezziyara — Full-Stack Developer in Rabat, Morocco"
-        description="Adam Ezziyara — Full-Stack Developer based in Rabat, Morocco. I build modern, fast websites and web apps with React, Next.js, TypeScript, Node.js and PostgreSQL. Available for freelance projects worldwide."
+        title="AE Agency — Web Development Agency in Rabat, Morocco"
+        description="AE Agency — web development agency based in Rabat, Morocco. We build modern, fast websites and web apps with React, Next.js, TypeScript, Node.js and PostgreSQL. Available for projects in Morocco and worldwide."
         path="/"
       />
       <Cursor />

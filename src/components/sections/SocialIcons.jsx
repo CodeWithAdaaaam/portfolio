@@ -4,7 +4,7 @@ import { TbFileText } from "react-icons/tb";
 import { HoverLink } from "../Navbar";
 import config from "../../data/config";
 
-// Fixed social-icon rail with a subtle magnetic hover effect, plus a resume button.
+// Fixed social-icon rail with a subtle magnetic hover effect.
 export default function SocialIcons() {
   useEffect(() => {
     document
@@ -49,11 +49,13 @@ export default function SocialIcons() {
   return (
     <div className="icons-section">
       <div className="social-icons" data-cursor="icons" id="social">
-        <span>
-          <a href={config.contact.github} target="_blank" rel="noopener noreferrer">
-            <FaGithub />
-          </a>
-        </span>
+        {config.contact.github && config.contact.github !== "#" && (
+          <span>
+            <a href={config.contact.github} target="_blank" rel="noopener noreferrer">
+              <FaGithub />
+            </a>
+          </span>
+        )}
         {config.contact.linkedin && config.contact.linkedin !== "#" && (
           <span>
             <a href={config.contact.linkedin} target="_blank" rel="noopener noreferrer">
@@ -69,8 +71,8 @@ export default function SocialIcons() {
           </span>
         )}
       </div>
-      <a className="resume-button" href="/resume.pdf" target="_blank" rel="noopener noreferrer">
-        <HoverLink text="RESUME" />
+      <a className="resume-button" href={`mailto:${config.contact.email}`}>
+        <HoverLink text="CONTACT US" />
         <span>
           <TbFileText />
         </span>

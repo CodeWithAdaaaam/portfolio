@@ -6,7 +6,10 @@ import config from "../../data/config";
 
 gsap.registerPlugin(ScrollTrigger);
 
+const isSet = (url) => url && url !== "#";
+
 export default function ContactSection() {
+  const hasSocial = ["github", "linkedin", "instagram"].some((k) => isSet(config.contact[k]));
   useEffect(() => {
     const timeline = gsap.timeline({
       scrollTrigger: {
@@ -47,22 +50,26 @@ export default function ContactSection() {
               <span>{config.social.location}</span>
             </p>
           </div>
+          {hasSocial && (
           <div className="contact-box">
             <h4>Social</h4>
-            <a href={config.contact.github} target="_blank" rel="noopener noreferrer" data-cursor="disable" className="contact-social">
-              Github <MdArrowOutward />
-            </a>
-            {config.contact.linkedin && config.contact.linkedin !== "#" && (
+            {isSet(config.contact.github) && (
+              <a href={config.contact.github} target="_blank" rel="noopener noreferrer" data-cursor="disable" className="contact-social">
+                Github <MdArrowOutward />
+              </a>
+            )}
+            {isSet(config.contact.linkedin) && (
               <a href={config.contact.linkedin} target="_blank" rel="noopener noreferrer" data-cursor="disable" className="contact-social">
                 Linkedin <MdArrowOutward />
               </a>
             )}
-            {config.contact.instagram && config.contact.instagram !== "#" && (
+            {isSet(config.contact.instagram) && (
               <a href={config.contact.instagram} target="_blank" rel="noopener noreferrer" data-cursor="disable" className="contact-social">
                 Instagram <MdArrowOutward />
               </a>
             )}
           </div>
+          )}
           <div className="contact-box">
             <h2>
               Designed and Developed <br /> by <span>{config.developer.fullName}</span>

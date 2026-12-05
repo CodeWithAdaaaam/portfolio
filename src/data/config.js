@@ -1,96 +1,48 @@
-// Site content / data — Adam Ezziyara.
-// Sourced from the CV and the portfolio_v2 project.
+// Site content / data — AE Agency.
+
+// Site content / data — AE Agency.
 
 const config = {
   developer: {
-    name: "Adam",
-    fullName: "Adam Ezziyara",
-    title: "Full-Stack Developer",
+    name: "AE",
+    fullName: "AE Agency",
+    title: "Web Development Agency",
     description:
-      "Full-Stack Developer from Rabat, Morocco, building modern, intuitive web applications with React, Next.js, TypeScript and Tailwind CSS. Computer Systems Engineering graduate, passionate about turning ideas into polished products.",
+      "AE Agency is a web development studio based in Rabat, Morocco. We design and build modern, fast and intuitive websites and web applications with React, Next.js, TypeScript and Tailwind CSS.",
   },
   social: {
-    github: "CodeWithAdaaaam",
     email: "ez.adam10@gmail.com",
     location: "Rabat, Morocco",
   },
   about: {
-    title: "About Me",
+    title: "About Us",
     description:
-      "I am Adam Ezziyara, a Full-Stack Developer from Rabat, Morocco. A Computer Systems Engineering graduate from SupMTI Rabat, I specialize in building modern websites and applications with React, Next.js, TypeScript and Tailwind CSS — from cinematic front-ends to robust Express, Flask and PostgreSQL back-ends. I take projects from design to deployment, in full autonomy, and I love transforming ideas into concrete, performant products.",
+      "AE Agency is a web development studio based in Rabat, Morocco. We build modern websites and applications with React, Next.js, TypeScript and Tailwind CSS — from cinematic front-ends to robust Express, Flask and PostgreSQL back-ends, as well as high-performance Magento storefronts. We take every project from design to deployment, end to end, and turn ideas into concrete, performant products for clients in Morocco and worldwide.",
   },
-  experiences: [
+  process: [
     {
-      position: "Full-Stack Developer",
-      company: "Freelance",
-      period: "2025 - Present",
-      location: "Rabat, Morocco",
+      step: "Discovery",
+      tag: "01",
       description:
-        "Building complete websites and web applications from design to deployment, managing each project end to end in full autonomy.",
-      responsibilities: [
-        "Developing modern web apps with Next.js, TypeScript, React and Tailwind CSS",
-        "Applying user-centered design principles for intuitive interfaces",
-        "Building and integrating APIs, auth and databases",
-        "Autonomous project management, meeting client deadlines",
-      ],
-      technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Node.js", "PostgreSQL"],
+        "We start by understanding your business, your audience and your goals, then define the scope, the features and the technical approach together.",
     },
     {
-      position: "Frontend Developer Intern",
-      company: "Kavaa Global Services",
-      period: "2025",
-      location: "Rabat, Morocco",
+      step: "Design",
+      tag: "02",
       description:
-        "Led the end-to-end frontend of CIRACbot, an intelligent banking chatbot, and built a multi-profile conversational application.",
-      responsibilities: [
-        "Designed and built the full frontend of the CIRACbot banking chatbot",
-        "Developed a multi-profile app (User, Client, Agent) with Flask and Jinja2",
-        "Integrated balance inquiry, credit simulation, card top-ups and dashboards",
-        "Worked in a professional environment focused on banking and AI",
-      ],
-      technologies: ["Flask", "Jinja2", "Python", "HTML/CSS", "JavaScript"],
+        "User-centered interfaces and a distinctive visual identity, prototyped and validated with you before a single line of production code is written.",
     },
     {
-      position: "Stock Manager",
-      company: "Deportivo.ma",
-      period: "2023 - 2025",
-      location: "Rabat, Morocco",
+      step: "Development",
+      tag: "03",
       description:
-        "Managed stock and inventory operations, combining organization and rigor with a growing focus on digital tools and automation.",
-      responsibilities: [
-        "Managing inventory and stock operations end to end",
-        "Coordinating with teams to keep data accurate and up to date",
-        "Improving processes with digital tools",
-      ],
-      technologies: ["Inventory", "Organization", "Odoo", "MS Office"],
+        "Clean, performant and responsive builds with Next.js, React, TypeScript and Node.js — with APIs, authentication and databases integrated end to end.",
     },
     {
-      position: "Bachelor's — Computer Systems Engineering",
-      company: "SupMTI Rabat",
-      period: "2026",
-      location: "Rabat, Morocco",
+      step: "Launch & Support",
+      tag: "04",
       description:
-        "Bachelor's Degree in Computer Systems Engineering, deepening software engineering, systems and web development fundamentals.",
-      responsibilities: [
-        "Software engineering and computer systems fundamentals",
-        "Algorithms, data structures and databases",
-        "Full-stack web development projects",
-      ],
-      technologies: ["Software Engineering", "Databases", "Web Development"],
-    },
-    {
-      position: "Specialized Technician — Digital Development (Full Stack)",
-      company: "OFPPT ISTA NTIC Hay Riad",
-      period: "2023 - 2025",
-      location: "Rabat, Morocco",
-      description:
-        "Specialized Technician diploma in Full-Stack Digital Development, with hands-on training across the modern web stack.",
-      responsibilities: [
-        "Frontend and backend web development",
-        "Building and shipping real projects",
-        "Version control, deployment and best practices",
-      ],
-      technologies: ["JavaScript", "React", "Node.js", "PHP", "MySQL"],
+        "Deployment, performance and SEO tuning, then ongoing maintenance and evolutions so your product keeps growing after go-live.",
     },
   ],
   projects: [
@@ -102,7 +54,7 @@ const config = {
       link: "https://deportivo.ma",
       previewPages: ["https://deportivo.ma"],
       description:
-        "A complete redesign and rebuild of Deportivo.ma, a Moroccan sports retail store, on Magento 2 with the Hyvä front-end. Designed and developed solo, from A to Z, for a fast, lightweight and mobile-first shopping experience that makes the catalog easy to browse and convert.",
+        "A complete redesign and rebuild of Deportivo.ma, a Moroccan sports retail store, on Magento 2 with the Hyvä front-end. Designed and developed end to end for a fast, lightweight and mobile-first shopping experience that makes the catalog easy to browse and convert.",
     },
     {
       id: 2,
@@ -125,7 +77,7 @@ const config = {
       id: 3,
       title: "KinaDB",
       category: "Data / Web App",
-      technologies: "Next.js", // TODO: complète la stack (TypeScript, Tailwind, DB, API...)
+      technologies: "Next.js",
       link: "https://kinadb.com",
       previewPages: ["https://kinadb.com"],
       description:
@@ -172,14 +124,14 @@ const config = {
       technologies: "Python, Flask, Jinja2, JavaScript",
       image: "/images/ciracbot.svg",
       description:
-        "An intelligent banking chatbot built during my internship at Kavaa Global Services. A multi-profile conversational app (User, Client, Agent) featuring balance inquiry, credit simulation, card top-ups, dispute management and statistical dashboards.",
+        "An intelligent banking chatbot built for the banking sector. A multi-profile conversational app (User, Client, Agent) featuring balance inquiry, credit simulation, card top-ups, dispute management and statistical dashboards.",
     },
   ],
   contact: {
     email: "ez.adam10@gmail.com",
-    github: "https://github.com/CodeWithAdaaaam",
-    linkedin: "https://www.linkedin.com/in/adam-ezziyara-7089092a7",
-    instagram: "#", // TODO: replace with your Instagram profile URL
+    github: "#",
+    linkedin: "#",
+    instagram: "#",
   },
   skills: {
     develop: {

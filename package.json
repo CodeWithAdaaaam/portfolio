@@ -1,9 +1,9 @@
 {
-  "name": "redoyanulhaque-portfolio",
+  "name": "ae-agency-website",
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Reconstructed source of the redoyanulhaque.me portfolio (Vite + React + Three.js + GSAP).",
+  "description": "AE Agency website (Vite + React + Three.js + GSAP).",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
