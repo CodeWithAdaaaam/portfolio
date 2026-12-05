@@ -2,7 +2,7 @@ import { useEffect, useRef } from "react";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import config from "../../data/config";
 
-// Toggles the active/sibling state of a "what I do" card (touch devices only).
+// Toggles the active/sibling state of a "what we do" card (touch devices only).
 function toggleCard(card) {
   card.classList.toggle("what-content-active");
   card.classList.remove("what-sibling");
@@ -45,7 +45,7 @@ export default function WhatIDo() {
           W<span className="hat-h2">HAT</span>
           <div>
             {" "}
-            I<span className="do-h2"> DO</span>
+            WE<span className="do-h2"> DO</span>
           </div>
         </h2>
       </div>

@@ -1,6 +1,5 @@
 // Fake progressive loader. Ticks the percentage up randomly to ~91%, then the
 // `loaded()` promise (called once the 3D scene is actually ready) races it to 100%.
-// Recovered from the original bundle.
 
 export default function createLoader(setPercent) {
   let percent = 0;

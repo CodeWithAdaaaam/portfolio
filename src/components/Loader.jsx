@@ -40,7 +40,7 @@ export default function Loader({ percent }) {
     <>
       <div className="loading-header">
         <a href="/#" className="loader-title" data-cursor="disable">
-          AdamEzziyara
+          AEAgency
         </a>
         <div className={`loaderGame ${isOut && "loader-out"}`}>
           <div className="loaderGame-container">
@@ -57,10 +57,10 @@ export default function Loader({ percent }) {
       <div className="loading-screen">
         <div className="loading-marquee">
           <Marquee>
-            <span>{"  Full-Stack Developer  "}</span>{" "}
-            <span>{"  Frontend Developer  "}</span>
-            <span>{"  Full-Stack Developer  "}</span>{" "}
-            <span>{"  Frontend Developer  "}</span>
+            <span>{"  Web Development Agency  "}</span>{" "}
+            <span>{"  Websites & Web Apps  "}</span>
+            <span>{"  Web Development Agency  "}</span>{" "}
+            <span>{"  Websites & Web Apps  "}</span>
           </Marquee>
         </div>
 

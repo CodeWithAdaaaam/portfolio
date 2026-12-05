@@ -6,16 +6,14 @@ export default function CtaSection() {
     <div className="cta-section">
       <div className="cta-buttons">
         <Link to="/play" className="cta-btn cta-btn-play" data-cursor="disable">
-          Play With Me →
+          Play Chess →
         </Link>
         <a
-          href={config.contact.linkedin}
-          target="_blank"
-          rel="noopener noreferrer"
+          href={`mailto:${config.contact.email}`}
           className="cta-btn cta-btn-hire"
           data-cursor="disable"
         >
-          Hire Me →
+          Work With Us →
         </a>
       </div>
     </div>

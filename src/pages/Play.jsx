@@ -6,10 +6,7 @@ import pieces from "../data/chessPieces";
 import SEO from "../components/SEO";
 import "../styles/Play.css";
 
-// Faithful reconstruction of the recovered Play chunk: play White against the
-// Stockfish engine (served as /redoxchess.js). The original also had an AI chat
-// panel calling a /api/chat backend — removed here since that serverless
-// function was not recoverable.
+// Play White against the Stockfish engine (served as /stockfish.js).
 export default function Play() {
   const [game, setGame] = useState(() => new Chess());
   const [selectedSquare, setSelectedSquare] = useState(null);
@@ -173,8 +170,8 @@ export default function Play() {
   return (
     <div className="play-page">
       <SEO
-        title="Play Chess — Adam Ezziyara"
-        description="Play a game of chess against a Stockfish engine on Adam Ezziyara's portfolio."
+        title="Play Chess — AE Agency"
+        description="Play a game of chess against a Stockfish engine on the AE Agency website."
         path="/play"
       />
       <div className="play-header">

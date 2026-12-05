@@ -1,6 +1,5 @@
 // Custom lightweight SplitText implementation (splits text into char / word /
-// line spans for GSAP staggered animations). Recovered from the original bundle
-// — this is a hand-rolled replacement for GSAP's paid SplitText plugin.
+// line spans for GSAP staggered animations). This is a hand-rolled replacement for GSAP's paid SplitText plugin.
 
 export default class SplitText {
   constructor(target, options) {

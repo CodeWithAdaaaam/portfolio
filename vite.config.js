@@ -26,12 +26,10 @@ function seoContentPlugin() {
             )}</strong></a> — ${esc(p.category)}: ${esc(p.description)}</li>`
         )
         .join("");
-      const experience = config.experiences
+      const process = config.process
         .map(
           (e) =>
-            `<li><strong>${esc(e.position)}</strong>, ${esc(e.company)} (${esc(
-              e.period
-            )}) — ${esc(e.description)}</li>`
+            `<li><strong>${esc(e.step)}</strong> — ${esc(e.description)}</li>`
         )
         .join("");
 
@@ -42,14 +40,10 @@ function seoContentPlugin() {
 <p>${skills}</p>
 <h2>Projects</h2>
 <ul>${projects}</ul>
-<h2>Career &amp; experience</h2>
-<ul>${experience}</ul>
+<h2>How we work</h2>
+<ul>${process}</ul>
 <h2>Contact</h2>
-<p>Email: ${esc(config.contact.email)} · Location: ${esc(
-        config.social.location
-      )} · GitHub: ${esc(config.contact.github)} · LinkedIn: ${esc(
-        config.contact.linkedin
-      )}</p>
+<p>Email: ${esc(config.contact.email)} · Location: ${esc(config.social.location)}</p>
 </div></noscript>`;
 
       return html.replace("</body>", `${block}\n</body>`);

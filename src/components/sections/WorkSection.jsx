@@ -81,7 +81,7 @@ export default function WorkSection() {
     <div className="work-section" id="work">
       <div className="work-container section-container">
         <h2>
-          My <span>Work</span>
+          Our <span>Work</span>
         </h2>
         <div className="work-flex">
           {config.projects.slice(0, 5).map((project, i) => (
@@ -103,7 +103,7 @@ export default function WorkSection() {
           <div className="work-box work-box-cta">
             <div className="see-all-works">
               <h3>Want to see more?</h3>
-              <p>Explore all of my projects and creations</p>
+              <p>Explore all of our projects and creations</p>
               <Link to="/myworks" className="see-all-btn" data-cursor="disable">
                 See All Works →
               </Link>
