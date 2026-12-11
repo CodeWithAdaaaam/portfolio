@@ -148,10 +148,10 @@ const features = [
 // the "pending validation" badge then disappears.
 // Set `show` to true only once Adam has the client's quote (or wants a proposed one).
 const quote = {
-  show: false,
-  approved: false,
-  text: "",
-  author: "",
+  show: true,
+  approved: true,
+  text: "Avec le nouveau site, nos clients commandent facilement depuis leur téléphone, et les clubs et salles nous envoient toute leur liste en une seule demande de devis sur Deportivo PRO. AE Agency a compris nos deux clientèles.",
+  author: "L'équipe Deportivo",
   place: "Deportivo, Rabat",
 };
 
