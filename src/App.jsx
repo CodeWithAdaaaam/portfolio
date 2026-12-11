@@ -9,6 +9,7 @@ const MainContainer = lazy(() => import("./components/MainContainer"));
 const MyWorks = lazy(() => import("./pages/MyWorks"));
 const Play = lazy(() => import("./pages/Play"));
 const CaseStudyPosture = lazy(() => import("./pages/CaseStudyPosture"));
+const CaseStudyDeportivo = lazy(() => import("./pages/CaseStudyDeportivo"));
 
 export default function App() {
   return (
@@ -41,6 +42,14 @@ export default function App() {
           element={
             <Suspense fallback={<div>Loading...</div>}>
               <CaseStudyPosture />
+            </Suspense>
+          }
+        />
+        <Route
+          path="/cas-client/deportivo"
+          element={
+            <Suspense fallback={<div>Loading...</div>}>
+              <CaseStudyDeportivo />
             </Suspense>
           }
         />
