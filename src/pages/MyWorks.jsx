@@ -38,6 +38,11 @@ export default function MyWorks() {
               <p className="myworks-card-category">{project.category}</p>
               <p className="myworks-card-description">{project.description}</p>
               <p className="myworks-card-tech">{project.technologies}</p>
+              {project.caseStudy && (
+                <Link to={project.caseStudy} className="myworks-card-case" data-cursor="disable">
+                  Lire le cas client →
+                </Link>
+              )}
             </div>
           </div>
         ))}

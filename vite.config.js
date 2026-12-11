@@ -1,5 +1,6 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
+import { resolve } from "node:path";
 import config from "./src/data/config.js";
 
 const esc = (s) =>
@@ -12,6 +13,8 @@ function seoContentPlugin() {
   return {
     name: "seo-noscript-content",
     transformIndexHtml(html) {
+      // Case-study pages carry their own crawlable content.
+      if (html.includes('data-page="case-study"')) return html;
       const skills = [
         ...config.skills.develop.tools,
         ...config.skills.design.tools,
@@ -55,6 +58,12 @@ export default defineConfig({
   plugins: [react(), seoContentPlugin()],
   build: {
     rollupOptions: {
+      // Each case study gets its own HTML entry so link previews (WhatsApp,
+      // LinkedIn, Facebook) and crawlers see its own title, description and image.
+      input: {
+        main: resolve(__dirname, "index.html"),
+        casePosture: resolve(__dirname, "cas-client/posture/index.html"),
+      },
       output: {
         manualChunks: {
           three: ["three"],

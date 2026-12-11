@@ -66,13 +66,35 @@
 .cs-top .back-button {
   margin: 0;
 }
-.cs-tag {
+.cs-crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
   font-size: 14px;
+  color: #ffffff80;
+}
+.cs-crumbs li + li::before {
+  content: "/";
+  margin-right: 8px;
+}
+.cs-crumbs a {
   color: var(--accentColor);
-  background: #ffffff08;
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  padding: 6px 14px;
-  border-radius: 20px;
+}
+.cs-page p a {
+  color: var(--accentColor);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.cs-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
 }
 .cs-hero-grid {
   display: grid;
@@ -382,16 +404,6 @@
   font-weight: 400;
   color: var(--csCream);
   max-width: 34ch;
-}
-.cs-page .cs-pending {
-  display: inline-block;
-  margin-bottom: 22px;
-  background: #ffe9a8;
-  color: #3d2c00;
-  border-radius: 20px;
-  padding: 5px 14px;
-  font-size: 13px;
-  font-weight: 600;
 }
 .cs-who {
   margin-top: 26px;
