@@ -105,14 +105,14 @@ function Phone() {
       <div className="cs-phone">
         <div className="cs-screen cs-shot">
           <img
-            src="/cas-client/deportivo-pro-mobile.webp"
-            alt="Page d'accueil du portail Deportivo PRO sur téléphone"
+            src="/cas-client/deportivo-mobile.webp"
+            alt="Page d'accueil de la boutique en ligne deportivo.ma sur téléphone"
             width="485"
             height="992"
           />
         </div>
       </div>
-      <figcaption>Capture réelle de pro.deportivo.ma sur téléphone, décembre 2026</figcaption>
+      <figcaption>Capture réelle de deportivo.ma sur téléphone, décembre 2026</figcaption>
     </figure>
   );
 }
