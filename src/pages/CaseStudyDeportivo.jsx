@@ -10,7 +10,7 @@ const WHATSAPP = "https://wa.me/212760530928";
 const stats = [
   { value: "2", label: "boutiques en ligne : le site grand public et le portail PRO" },
   { value: "1 134", label: "produits au catalogue PRO, avec demande de devis en ligne" },
-  { value: "48 h", label: "pour qu'un club ou une salle reçoive son devis" },
+  { value: "10", label: "familles de produits pour les pros, du cardio aux sols sportifs" },
 ];
 
 const features = [
@@ -31,8 +31,8 @@ const features = [
   },
   {
     icon: "doc",
-    title: "Devis et facture pro",
-    text: "Réponse sous 48 heures, prix alignés sur la boutique en ligne et facture avec ICE.",
+    title: "Un seul devis, une facture avec ICE",
+    text: "Toute la liste part en une seule demande de devis, avec une facture ICE. Les pages « Équiper un espace » guident ceux qui partent d'un projet.",
   },
   {
     icon: "truck",
@@ -99,48 +99,38 @@ const icons = {
   ),
 };
 
-const items = [
-  { name: "Tapis de course", note: "Cardio training", qty: 4 },
-  { name: "Banc de musculation", note: "Bancs", qty: 6 },
-  { name: "Table de ping-pong", note: "Jeux d'intérieur", qty: 2 },
-];
-
 function Phone() {
   return (
     <figure className="cs-phone-wrap">
-      <div className="cs-phone" aria-label="Illustration du devis sur le portail PRO">
-        <div className="cs-screen">
-          <div className="cs-sbar">
-            <span>9:41</span>
-            <i />
-            <span>5G</span>
-          </div>
-          <div className="cs-brand">
-            <b>
-              DEPORTIVO <em>PRO</em>
-            </b>
-            <small>Mon devis · Salle de sport</small>
-          </div>
-          {items.map((it) => (
-            <div className="cs-slot cs-item" key={it.name}>
-              <span className="n">
-                {it.name}
-                <small>{it.note}</small>
-              </span>
-              <span className="p">× {it.qty}</span>
-            </div>
-          ))}
-          <div className="cs-send">Envoyer ma demande de devis</div>
-          <div className="cs-toast">
-            <b>Demande envoyée</b>
-            Votre devis arrive sous 48 heures, facture avec ICE.
-          </div>
+      <div className="cs-phone">
+        <div className="cs-screen cs-shot">
+          <img
+            src="/cas-client/deportivo-pro-mobile.webp"
+            alt="Page d'accueil du portail Deportivo PRO sur téléphone"
+            width="485"
+            height="992"
+          />
         </div>
       </div>
-      <figcaption>Illustration du devis sur le portail PRO</figcaption>
+      <figcaption>Capture réelle de pro.deportivo.ma sur téléphone, décembre 2026</figcaption>
     </figure>
   );
 }
+
+const shots = [
+  {
+    src: "/cas-client/deportivo-desktop.webp",
+    url: "deportivo.ma",
+    alt: "Page d'accueil de la boutique en ligne deportivo.ma sur ordinateur",
+    caption: "La boutique grand public",
+  },
+  {
+    src: "/cas-client/deportivo-pro-desktop.webp",
+    url: "pro.deportivo.ma",
+    alt: "Page d'accueil du portail Deportivo PRO sur ordinateur",
+    caption: "Le portail PRO pour les clubs, salles et écoles",
+  },
+];
 
 export default function CaseStudyDeportivo() {
   // The home page locks body scroll for its own effects; this page scrolls normally.
@@ -249,6 +239,28 @@ export default function CaseStudyDeportivo() {
               devis.
             </p>
           </div>
+        </div>
+      </section>
+
+      <section className="cs-section cs-shots-sec">
+        <div className="cs-wrap">
+          <p className="cs-label">Les sites en ligne</p>
+          <h2>Deux sites, une même marque</h2>
+          <div className="cs-shots">
+            {shots.map((sh) => (
+              <figure className="cs-browser" key={sh.url}>
+                <div className="cs-bar">
+                  <i />
+                  <i />
+                  <i />
+                  <span>{sh.url}</span>
+                </div>
+                <img src={sh.src} alt={sh.alt} width="1374" height="868" loading="lazy" />
+                <figcaption>{sh.caption}</figcaption>
+              </figure>
+            ))}
+          </div>
+          <p className="cs-since">Captures réelles prises sur les deux sites en décembre 2026.</p>
         </div>
       </section>
 
