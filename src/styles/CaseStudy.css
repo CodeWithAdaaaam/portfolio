@@ -587,3 +587,10 @@
 .cs-browser img { display: block; width: 100%; height: auto; }
 .cs-browser figcaption { padding: 12px 14px; font-size: 14px; color: rgba(255,255,255,.7); }
 @media (max-width: 760px) { .cs-shots { grid-template-columns: 1fr; } }
+
+/* Internal links to other work (Deportivo) */
+.cs-more-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 28px; }
+.cs-more-card { display: block; text-decoration: none; color: inherit; transition: border-color .2s, transform .2s; }
+.cs-more-card:hover { transform: translateY(-2px); border-color: var(--accentColor); }
+.cs-more-card span { display: inline-block; margin-top: 10px; color: var(--accentColor); font-weight: 600; }
+@media (max-width: 760px) { .cs-more-grid { grid-template-columns: 1fr; } }

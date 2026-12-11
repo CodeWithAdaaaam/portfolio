@@ -4,6 +4,98 @@ import SEO from "../components/SEO";
 import "../styles/CaseStudy.css";
 
 const WHATSAPP = "https://wa.me/212760530928";
+const SITE = "https://ae-agency.vercel.app";
+const PAGE_URL = SITE + "/cas-client/deportivo";
+const PAGE_TITLE = "Création site e-commerce au Maroc : cas Deportivo | AE Agency";
+const PAGE_DESC =
+  "Site e-commerce Magento 2 Hyvä et portail B2B de devis pour Deportivo, magasin de sport à Rabat. Le cas client complet par AE Agency, agence web à Rabat.";
+const OG_IMAGE = SITE + "/cas-client/deportivo-og.jpg";
+
+// Structured data for this page: case study (Article), breadcrumb, and the two
+// sites built, attributed to the agency Organization declared in index.html.
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": PAGE_URL + "#article",
+      headline: "Un site e-commerce Magento et un portail B2B pour Deportivo",
+      description: PAGE_DESC,
+      inLanguage: "fr-MA",
+      url: PAGE_URL,
+      mainEntityOfPage: PAGE_URL,
+      image: [OG_IMAGE, SITE + "/cas-client/deportivo-pro-desktop.webp"],
+      datePublished: "2026-12-11",
+      dateModified: "2026-12-11",
+      author: { "@id": SITE + "/#aeagency" },
+      publisher: { "@id": SITE + "/#aeagency" },
+      about: [
+        { "@type": "Thing", name: "Création de site e-commerce" },
+        { "@type": "Thing", name: "Magento 2" },
+        { "@type": "Thing", name: "Portail B2B" },
+      ],
+      mentions: [
+        { "@type": "WebSite", name: "Deportivo", url: "https://deportivo.ma/" },
+        { "@type": "WebSite", name: "Deportivo PRO", url: "https://pro.deportivo.ma/" },
+      ],
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": PAGE_URL + "#breadcrumb",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "AE Agency", item: SITE + "/" },
+        { "@type": "ListItem", position: 2, name: "Réalisations", item: SITE + "/myworks" },
+        { "@type": "ListItem", position: 3, name: "Cas client Deportivo", item: PAGE_URL },
+      ],
+    },
+  ],
+};
+
+// Page-only <head> additions the shared SEO component doesn't cover.
+// Everything is restored on leave so other routes keep the site defaults.
+function useCaseStudyHead() {
+  useEffect(() => {
+    const head = document.head;
+    const prevLang = document.documentElement.lang;
+    document.documentElement.lang = "fr";
+    const touched = [];
+    const setMeta = (key, attr, value) => {
+      let el = head.querySelector(`meta[${attr}="${key}"]`);
+      const created = !el;
+      if (!el) {
+        el = document.createElement("meta");
+        el.setAttribute(attr, key);
+        head.appendChild(el);
+      }
+      touched.push({ el, created, prev: el.getAttribute("content") });
+      el.setAttribute("content", value);
+    };
+    setMeta("og:type", "property", "article");
+    setMeta("og:locale", "property", "fr_FR");
+    setMeta("og:image", "property", OG_IMAGE);
+    setMeta("og:image:width", "property", "1200");
+    setMeta("og:image:height", "property", "630");
+    setMeta("og:image:alt", "property", "Le site e-commerce deportivo.ma réalisé par AE Agency");
+    setMeta("twitter:image", "name", OG_IMAGE);
+    setMeta(
+      "keywords",
+      "name",
+      "création site e-commerce Maroc, site e-commerce Magento, Magento 2 Hyvä, portail B2B, devis en ligne, agence web Rabat, agence e-commerce Maroc, Deportivo"
+    );
+    const script = document.createElement("script");
+    script.type = "application/ld+json";
+    script.textContent = JSON.stringify(jsonLd);
+    head.appendChild(script);
+    return () => {
+      document.documentElement.lang = prevLang;
+      touched.reverse().forEach(({ el, created, prev }) => {
+        if (created) el.remove();
+        else if (prev !== null) el.setAttribute("content", prev);
+      });
+      script.remove();
+    };
+  }, []);
+}
 
 // Facts read on deportivo.ma and pro.deportivo.ma in December 2026.
 // Replace with the client's own results (orders, quote requests...) once Adam gives them.
@@ -106,7 +198,7 @@ function Phone() {
         <div className="cs-screen cs-shot">
           <img
             src="/cas-client/deportivo-mobile.webp"
-            alt="Page d'accueil de la boutique en ligne deportivo.ma sur téléphone"
+            alt="Site e-commerce deportivo.ma sur téléphone, réalisé sur Magento 2 et Hyvä par AE Agency"
             width="485"
             height="992"
           />
@@ -121,18 +213,19 @@ const shots = [
   {
     src: "/cas-client/deportivo-desktop.webp",
     url: "deportivo.ma",
-    alt: "Page d'accueil de la boutique en ligne deportivo.ma sur ordinateur",
+    alt: "Page d'accueil du site e-commerce deportivo.ma sur ordinateur, magasin de sport à Rabat",
     caption: "La boutique grand public",
   },
   {
     src: "/cas-client/deportivo-pro-desktop.webp",
     url: "pro.deportivo.ma",
-    alt: "Page d'accueil du portail Deportivo PRO sur ordinateur",
+    alt: "Portail B2B Deportivo PRO sur ordinateur, avec demande de devis en ligne pour clubs et salles",
     caption: "Le portail PRO pour les clubs, salles et écoles",
   },
 ];
 
 export default function CaseStudyDeportivo() {
+  useCaseStudyHead();
   // The home page locks body scroll for its own effects; this page scrolls normally.
   useEffect(() => {
     const prev = document.body.style.overflowY;
@@ -146,8 +239,8 @@ export default function CaseStudyDeportivo() {
   return (
     <div className="cs-page cs-dep">
       <SEO
-        title="Cas client DEPORTIVO — Site e-commerce Magento Hyvä et portail B2B | AE Agency"
-        description="Comment AE Agency a refait l'e-commerce de Deportivo, magasin de sport multimarque à Rabat : un site Magento 2 Hyvä pensé pour le mobile et un portail PRO de devis en ligne pour les clubs, salles et écoles."
+        title={PAGE_TITLE}
+        description={PAGE_DESC}
         path="/cas-client/deportivo"
       />
 
@@ -161,9 +254,9 @@ export default function CaseStudyDeportivo() {
           </div>
           <div className="cs-hero-grid">
             <div>
-              <p className="cs-kicker">Deportivo · Magasin de sport multimarque, Rabat</p>
+              <p className="cs-kicker">Création de site e-commerce · Deportivo, Rabat</p>
               <h1>
-                Une boutique en ligne <span>et un portail PRO</span> pour Deportivo
+                Un site e-commerce Magento <span>et un portail B2B</span> pour Deportivo
               </h1>
               <p className="cs-lead">
                 Deportivo vend du sport pour tous, de la paire de running à la salle de fitness
@@ -231,7 +324,7 @@ export default function CaseStudyDeportivo() {
           </div>
           <div>
             <p className="cs-label">Notre réponse</p>
-            <h2>Une boutique grand public et un portail B2B, sur la même base</h2>
+            <h2>Un site e-commerce Magento 2 Hyvä et un portail B2B, sur la même base</h2>
             <p>
               Nous avons reconstruit deportivo.ma sur Magento 2 avec un thème Hyvä sur mesure,
               aux couleurs jaune et noir de la marque. Sur la même base, nous avons lancé
@@ -245,7 +338,7 @@ export default function CaseStudyDeportivo() {
       <section className="cs-section cs-shots-sec">
         <div className="cs-wrap">
           <p className="cs-label">Les sites en ligne</p>
-          <h2>Deux sites, une même marque</h2>
+          <h2>Le site e-commerce et le portail B2B, en ligne aujourd'hui</h2>
           <div className="cs-shots">
             {shots.map((sh) => (
               <figure className="cs-browser" key={sh.url}>
@@ -301,6 +394,30 @@ export default function CaseStudyDeportivo() {
           </div>
         </section>
       )}
+
+      <nav className="cs-section cs-more" aria-label="Autres réalisations">
+        <div className="cs-wrap">
+          <p className="cs-label">Autres réalisations</p>
+          <h2>Découvrez nos autres projets web</h2>
+          <div className="cs-more-grid">
+            <Link to="/cas-client/posture" className="cs-feat cs-more-card" data-cursor="disable">
+              <h3>Cas client Posture</h3>
+              <p>La plateforme de réservation en ligne d'un studio de Pilates à Rabat.</p>
+              <span>Lire le cas client →</span>
+            </Link>
+            <Link to="/myworks" className="cs-feat cs-more-card" data-cursor="disable">
+              <h3>Tous nos projets</h3>
+              <p>Sites vitrines, sites e-commerce et applications web réalisés par AE Agency.</p>
+              <span>Voir les réalisations →</span>
+            </Link>
+            <Link to="/" className="cs-feat cs-more-card" data-cursor="disable">
+              <h3>AE Agency, agence web à Rabat</h3>
+              <p>Création de sites web et e-commerce au Maroc, de la maquette à la mise en ligne.</p>
+              <span>Découvrir l'agence →</span>
+            </Link>
+          </div>
+        </div>
+      </nav>
 
       <section className="cs-section cs-cta">
         <div className="cs-wrap cs-cta-grid">
