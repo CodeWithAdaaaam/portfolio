@@ -17,6 +17,9 @@
 ## Pages
 - [Home](https://ae-agency.vercel.app/): agency intro, services, process and contact
 - [Our Works](https://ae-agency.vercel.app/myworks): all projects
+- [Cas client Posture](https://ae-agency.vercel.app/cas-client/posture): case study (FR) of the
+  online booking platform built for Posture Haus, a Pilates studio in Harhoura, Rabat:
+  600 bookings, 100 clients and 80% class fill rate since its September 2026 opening
 - [Play](https://ae-agency.vercel.app/play): a chess game vs a Stockfish engine
 
 ## Projects

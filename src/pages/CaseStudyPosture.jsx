@@ -45,10 +45,9 @@ const features = [
   },
 ];
 
-// Set `approved` to true once Posture has validated these exact words:
-// the "pending validation" badge then disappears.
+// Wording validated by Posture (Dec 2026). Set `approved` to false to hide it.
 const quote = {
-  approved: false,
+  approved: true,
   text: "On voulait que réserver chez nous soit aussi simple que le reste de l'expérience. Depuis l'ouverture, nos clientes réservent, annulent et suivent leurs crédits toutes seules, et nous, on se concentre sur les cours.",
   author: "L'équipe Posture",
   place: "Posture Haus, Harhoura",
@@ -97,7 +96,7 @@ const slots = [
 function Phone() {
   return (
     <figure className="cs-phone-wrap">
-      <div className="cs-phone" aria-label="Illustration de l'écran de réservation">
+      <div className="cs-phone" role="img" aria-label="Illustration de l'écran de réservation">
         <div className="cs-screen">
           <div className="cs-sbar">
             <span>9:41</span>
@@ -144,42 +143,51 @@ function Phone() {
 }
 
 export default function CaseStudyPosture() {
-  // The home page locks body scroll for its own effects; this page scrolls normally.
+  // The home page locks body scroll for its own effects; this page scrolls
+  // normally. The page is in French, so the document language follows.
   useEffect(() => {
     const prev = document.body.style.overflowY;
+    const prevLang = document.documentElement.lang;
     document.body.style.overflowY = "auto";
+    document.documentElement.lang = "fr";
     window.scrollTo(0, 0);
     return () => {
       document.body.style.overflowY = prev;
+      document.documentElement.lang = prevLang;
     };
   }, []);
 
   return (
     <div className="cs-page">
       <SEO
-        title="Cas client POSTURE — Plateforme de réservation pour studio de Pilates | AE Agency"
-        description="Comment AE Agency a conçu la plateforme de réservation de Posture Haus, studio de Pilates à Harhoura : 600 réservations en ligne, 100 clientes inscrites et des cours remplis à 80 % depuis l'ouverture."
+        title="Plateforme de réservation pour studio de Pilates : cas client Posture | AE Agency"
+        description="Comment AE Agency, agence web à Rabat, a créé la plateforme de réservation en ligne de Posture Haus, studio de Pilates à Harhoura : 600 réservations, 100 clientes et des cours remplis à 80 % depuis l'ouverture."
         path="/cas-client/posture"
       />
 
       <header className="cs-hero">
         <div className="cs-wrap">
-          <div className="cs-top">
+          <nav className="cs-top" aria-label="Fil d'Ariane">
             <Link to="/" className="back-button" data-cursor="disable">
               ← AE Agency
             </Link>
-            <span className="cs-tag">Cas client</span>
-          </div>
+            <ol className="cs-crumbs">
+              <li>
+                <Link to="/myworks">Projets</Link>
+              </li>
+              <li aria-current="page">Cas client Posture</li>
+            </ol>
+          </nav>
           <div className="cs-hero-grid">
             <div>
-              <p className="cs-kicker">Posture Haus · Studio de Pilates, Harhoura</p>
+              <p className="cs-kicker">Cas client · Plateforme de réservation en ligne</p>
               <h1>
-                <span>600 réservations</span> en ligne depuis l'ouverture de Posture
+                <span>600 réservations</span> en ligne pour Posture, studio de Pilates à Rabat
               </h1>
               <p className="cs-lead">
                 Posture Haus est un studio de Pilates haut de gamme face à l'océan, à Harhoura.
-                Nous avons conçu sa plateforme de réservation avant l'ouverture, pour que ses
-                clientes réservent seules et que l'équipe se consacre aux cours.
+                Notre agence web a conçu sa plateforme de réservation avant l'ouverture, pour que
+                ses clientes réservent seules et que l'équipe se consacre aux cours.
               </p>
               <div className="cs-btns">
                 <a className="cs-btn cs-btn-main" href={WHATSAPP} data-cursor="disable">
@@ -216,6 +224,7 @@ export default function CaseStudyPosture() {
               </div>
             ))}
           </div>
+          <h2 className="cs-sr">Résultats de la plateforme de réservation</h2>
           <p className="cs-since">Chiffres de Posture depuis son ouverture en septembre 2026.</p>
         </div>
       </section>
@@ -224,7 +233,7 @@ export default function CaseStudyPosture() {
         <div className="cs-wrap cs-two">
           <div>
             <p className="cs-label">Le défi</p>
-            <h2>Ouvrir un studio où chaque place compte</h2>
+            <h2>Ouvrir un studio de Pilates où chaque place compte</h2>
             <p>
               Chez Posture, les cours Reformer se font à six personnes au maximum. Une place vide
               ou une absence de dernière minute se voit tout de suite.
@@ -238,11 +247,15 @@ export default function CaseStudyPosture() {
           </div>
           <div>
             <p className="cs-label">Notre réponse</p>
-            <h2>Une plateforme sur mesure, livrée avant l'ouverture</h2>
+            <h2>Une plateforme de réservation sur mesure, livrée avant l'ouverture</h2>
             <p>
               Nous avons construit la plateforme de réservation et le site du studio en un seul
               outil, aux couleurs de Posture. Les clientes réservent depuis leur téléphone, et
-              l'équipe pilote tout depuis son espace de gestion.
+              l'équipe pilote tout depuis son espace de gestion. Vous pouvez la voir en ligne sur{" "}
+              <a href="https://posture-life.com/" target="_blank" rel="noopener">
+                posture-life.com
+              </a>
+              .
             </p>
           </div>
         </div>
@@ -250,8 +263,8 @@ export default function CaseStudyPosture() {
 
       <section className="cs-section cs-features">
         <div className="cs-wrap">
-          <p className="cs-label">Ce que fait la plateforme</p>
-          <h2>Tout le parcours de la cliente, sans un message à gérer</h2>
+          <p className="cs-label">Fonctionnalités</p>
+          <h2>Tout le parcours de la cliente, de la réservation au rappel WhatsApp</h2>
           <div className="cs-feat-grid">
             {features.map((f) => (
               <div className="cs-feat" key={f.title}>
@@ -268,11 +281,9 @@ export default function CaseStudyPosture() {
         </div>
       </section>
 
+      {quote.approved && (
       <section className="cs-quote">
         <div className="cs-wrap">
-          {!quote.approved && (
-            <p className="cs-pending">Avis proposé, en attente de validation par Posture</p>
-          )}
           <blockquote>« {quote.text} »</blockquote>
           <div className="cs-who">
             <i>P</i>
@@ -283,16 +294,18 @@ export default function CaseStudyPosture() {
           </div>
         </div>
       </section>
+      )}
 
       <section className="cs-section cs-cta">
         <div className="cs-wrap cs-cta-grid">
           <div>
             <h2>
-              Votre studio pourrait être <span>le prochain</span>
+              Une plateforme de réservation pour <span>votre studio</span> ?
             </h2>
             <p>
-              Pilates, yoga, beauté ou bien-être : nous créons votre plateforme de réservation, à
-              votre image, avec rappels WhatsApp et suivi de remplissage. Écrivez-nous pour en
+              Pilates, yoga, salle de sport, institut de beauté ou spa : AE Agency, agence web basée
+              à Rabat, crée votre site et votre plateforme de réservation en ligne, à votre image,
+              avec rappels WhatsApp et suivi de remplissage, partout au Maroc. Écrivez-nous pour en
               parler.
             </p>
             <div className="cs-btns">
@@ -311,7 +324,9 @@ export default function CaseStudyPosture() {
             </div>
             <div>
               <small>Site</small>
-              <b>ae-agency.vercel.app</b>
+              <b>
+                <Link to="/">ae-agency.vercel.app</Link>
+              </b>
             </div>
             <div>
               <small>Basés à</small>

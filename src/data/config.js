@@ -63,6 +63,7 @@ const config = {
       technologies: "Next.js, TypeScript, Express, Prisma, PostgreSQL, Tailwind CSS",
       image: "/images/posture.svg",
       link: "https://posture-life.com/",
+      caseStudy: "/cas-client/posture",
       previewPages: [
         "https://posture-life.com/",
         "https://posture-life.com/studio",
