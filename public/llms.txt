@@ -20,6 +20,9 @@
 - [Cas client Posture](https://ae-agency.vercel.app/cas-client/posture): case study (FR) of the
   online booking platform built for Posture Haus, a Pilates studio in Harhoura, Rabat:
   600 bookings, 100 clients and 80% class fill rate since its September 2026 opening
+- [Cas client Deportivo](https://ae-agency.vercel.app/cas-client/deportivo): case study (FR) of
+  the Magento 2 Hyvä e-commerce site deportivo.ma and the B2B quote portal pro.deportivo.ma
+  built for Deportivo, a multi-brand sports store in Rabat
 - [Play](https://ae-agency.vercel.app/play): a chess game vs a Stockfish engine
 
 ## Projects

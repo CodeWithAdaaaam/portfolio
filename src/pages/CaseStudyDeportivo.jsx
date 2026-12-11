@@ -44,7 +44,7 @@ const jsonLd = {
       "@id": PAGE_URL + "#breadcrumb",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "AE Agency", item: SITE + "/" },
-        { "@type": "ListItem", position: 2, name: "Réalisations", item: SITE + "/myworks" },
+        { "@type": "ListItem", position: 2, name: "Projets", item: SITE + "/myworks" },
         { "@type": "ListItem", position: 3, name: "Cas client Deportivo", item: PAGE_URL },
       ],
     },
@@ -82,17 +82,23 @@ function useCaseStudyHead() {
       "name",
       "création site e-commerce Maroc, site e-commerce Magento, Magento 2 Hyvä, portail B2B, devis en ligne, agence web Rabat, agence e-commerce Maroc, Deportivo"
     );
-    const script = document.createElement("script");
-    script.type = "application/ld+json";
-    script.textContent = JSON.stringify(jsonLd);
-    head.appendChild(script);
+    // The dedicated HTML entry already ships this JSON-LD on a direct visit.
+    let script = document.getElementById("ld-deportivo");
+    const ownScript = !script;
+    if (ownScript) {
+      script = document.createElement("script");
+      script.type = "application/ld+json";
+      script.id = "ld-deportivo";
+      script.textContent = JSON.stringify(jsonLd);
+      head.appendChild(script);
+    }
     return () => {
       document.documentElement.lang = prevLang;
       touched.reverse().forEach(({ el, created, prev }) => {
         if (created) el.remove();
         else if (prev !== null) el.setAttribute("content", prev);
       });
-      script.remove();
+      if (ownScript) script.remove();
     };
   }, []);
 }
@@ -246,12 +252,17 @@ export default function CaseStudyDeportivo() {
 
       <header className="cs-hero">
         <div className="cs-wrap">
-          <div className="cs-top">
+          <nav className="cs-top" aria-label="Fil d'Ariane">
             <Link to="/" className="back-button" data-cursor="disable">
               ← AE Agency
             </Link>
-            <span className="cs-tag">Cas client</span>
-          </div>
+            <ol className="cs-crumbs">
+              <li>
+                <Link to="/myworks">Projets</Link>
+              </li>
+              <li aria-current="page">Cas client Deportivo</li>
+            </ol>
+          </nav>
           <div className="cs-hero-grid">
             <div>
               <p className="cs-kicker">Création de site e-commerce · Deportivo, Rabat</p>

@@ -1,6 +1,7 @@
 {
   "rewrites": [
     { "source": "/cas-client/posture", "destination": "/cas-client/posture/index.html" },
+    { "source": "/cas-client/deportivo", "destination": "/cas-client/deportivo/index.html" },
     { "source": "/((?!.*\\.).*)", "destination": "/index.html" }
   ]
 }

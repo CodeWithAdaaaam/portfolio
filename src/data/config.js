@@ -52,6 +52,7 @@ const config = {
       category: "E-commerce / Web App",
       technologies: "Magento 2, Hyvä, PHP, Tailwind CSS, Alpine.js",
       link: "https://deportivo.ma",
+      caseStudy: "/cas-client/deportivo",
       previewPages: ["https://deportivo.ma"],
       description:
         "A complete redesign and rebuild of Deportivo.ma, a Moroccan sports retail store, on Magento 2 with the Hyvä front-end. Designed and developed end to end for a fast, lightweight and mobile-first shopping experience that makes the catalog easy to browse and convert.",

@@ -63,6 +63,7 @@ export default defineConfig({
       input: {
         main: resolve(__dirname, "index.html"),
         casePosture: resolve(__dirname, "cas-client/posture/index.html"),
+        caseDeportivo: resolve(__dirname, "cas-client/deportivo/index.html"),
       },
       output: {
         manualChunks: {
