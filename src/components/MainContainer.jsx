@@ -12,18 +12,19 @@ import CtaSection from "./sections/CtaSection";
 import ContactSection from "./sections/ContactSection";
 import { animateReveal } from "../lib/animateReveal";
 import SEO from "./SEO";
+import { can3D } from "../lib/gpu";
 import "../styles/MainContainer.css";
 
 // Home page shell. `children` holds the lazily-loaded 3D character, which is
 // only mounted on desktop (> 1024px, non-mobile).
 export default function MainContainer({ children }) {
-  const [isDesktop, setIsDesktop] = useState(window.innerWidth > 1024);
+  const [isDesktop, setIsDesktop] = useState(() => can3D());
   const [isMobile] = useState(window.innerWidth <= 768);
 
   useEffect(() => {
     const onResize = () => {
       animateReveal();
-      setIsDesktop(window.innerWidth > 1024);
+      setIsDesktop(can3D());
     };
     onResize();
     window.addEventListener("resize", onResize);

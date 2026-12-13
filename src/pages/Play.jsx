@@ -168,7 +168,7 @@ export default function Play() {
   })();
 
   return (
-    <div className="play-page">
+    <main className="play-page">
       <SEO
         title="Play Chess — AE Agency"
         description="Play a game of chess against a Stockfish engine on the AE Agency website."
@@ -289,6 +289,6 @@ export default function Play() {
           </div>
         </div>
       </div>
-    </div>
+    </main>
   );
 }

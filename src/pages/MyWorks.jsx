@@ -6,7 +6,7 @@ import "../styles/MyWorks.css";
 
 export default function MyWorks() {
   return (
-    <div className="myworks-page">
+    <main className="myworks-page">
       <SEO
         title="Our Projects — AE Agency | Web Development Agency"
         description="Selected web projects by AE Agency: POSTURE (luxury Pilates studio), Barber Co., Barber Plus and CIRACbot — built with React, Next.js, TypeScript, Node.js and Supabase."
@@ -29,12 +29,14 @@ export default function MyWorks() {
               <LivePreview
                 pages={project.previewPages}
                 image={project.image}
-                alt={project.title}
+          width={project.imageWidth}
+          height={project.imageHeight}
+                alt={`Aperçu du projet ${project.title}`}
                 title={project.title}
               />
             </div>
             <div className="myworks-card-info">
-              <h3>{project.title}</h3>
+              <h3 aria-level={2}>{project.title}</h3>
               <p className="myworks-card-category">{project.category}</p>
               <p className="myworks-card-description">{project.description}</p>
               <p className="myworks-card-tech">{project.technologies}</p>
@@ -47,6 +49,6 @@ export default function MyWorks() {
           </div>
         ))}
       </div>
-    </div>
+    </main>
   );
 }

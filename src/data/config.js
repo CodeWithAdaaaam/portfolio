@@ -51,6 +51,9 @@ const config = {
       title: "Deportivo.ma",
       category: "E-commerce / Web App",
       technologies: "Magento 2, Hyvä, PHP, Tailwind CSS, Alpine.js",
+      image: "/cas-client/deportivo-desktop.webp",
+      imageWidth: 1374,
+      imageHeight: 868,
       link: "https://deportivo.ma",
       caseStudy: "/cas-client/deportivo",
       previewPages: ["https://deportivo.ma"],
@@ -80,6 +83,7 @@ const config = {
       title: "KinaDB",
       category: "Data / Web App",
       technologies: "Next.js",
+      image: "/images/kinadb.svg",
       link: "https://kinadb.com",
       previewPages: ["https://kinadb.com"],
       description:

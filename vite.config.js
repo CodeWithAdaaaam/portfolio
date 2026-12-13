@@ -82,6 +82,7 @@ function seoContentPlugin() {
 export default defineConfig({
   plugins: [react(), seoContentPlugin()],
   build: {
+    sourcemap: true,
     rollupOptions: {
       // Each case study gets its own HTML entry so link previews (WhatsApp,
       // LinkedIn, Facebook) and crawlers see its own title, description and image.

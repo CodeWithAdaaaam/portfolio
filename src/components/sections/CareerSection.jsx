@@ -16,8 +16,8 @@ export default function CareerSection() {
             <div className="career-info-box" key={i}>
               <div className="career-info-in">
                 <div className="career-role">
-                  <h4>{item.step}</h4>
-                  <h5>AE Agency</h5>
+                  <h4 aria-level={3}>{item.step}</h4>
+                  <h5 aria-level={4}>AE Agency</h5>
                 </div>
                 <h3>{item.tag}</h3>
               </div>

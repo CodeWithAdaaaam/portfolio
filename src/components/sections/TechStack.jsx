@@ -8,10 +8,13 @@ export default function TechStack() {
           autoPlay
           loop
           muted
+          preload="metadata"
+          aria-hidden="true"
           playsInline
           className="techstack-video"
         >
           <source src="/video/video.webm" type="video/webm" />
+          <track kind="captions" src="/video/captions.vtt" srcLang="en" label="English" />
         </video>
         <div className="techstack-overlay" />
       </div>
@@ -30,7 +33,7 @@ export default function TechStack() {
                   data-cursor="disable"
                   key={j}
                 >
-                  <img src={item.icon} alt={item.name} />
+                  <img src={item.icon} alt="" width="48" height="48" loading="lazy" />
                   <span>{item.name}</span>
                 </a>
               ))}

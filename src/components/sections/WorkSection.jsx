@@ -28,7 +28,9 @@ function WorkImage({ project }) {
         <LivePreview
           pages={project.previewPages}
           image={project.image}
-          alt={project.title}
+          width={project.imageWidth}
+          height={project.imageHeight}
+          alt={`Aperçu du projet ${project.title}`}
           title={project.title}
           className="work-preview"
         />

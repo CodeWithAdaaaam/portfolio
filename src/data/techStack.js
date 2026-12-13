@@ -33,7 +33,6 @@ const techStack = [
   ],
   [
     { name: "Figma", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg", url: "https://figma.com" },
-    { name: "Odoo", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/odoo/odoo-original.svg", url: "https://www.odoo.com" },
     { name: "MS Office", icon: "https://img.icons8.com/color/48/microsoft-office-2019.png", url: "https://www.microsoft.com/microsoft-365" },
   ],
 ];
