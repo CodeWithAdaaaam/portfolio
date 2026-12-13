@@ -16,10 +16,14 @@ function upsert(selector, attr, value, create) {
   el.setAttribute(attr, value);
 }
 
-export default function SEO({ title, description, path = "/" }) {
+export default function SEO({ title, description, path = "/", noindex = false }) {
   useEffect(() => {
     const url = SITE_URL + path;
     document.title = title;
+    upsert('meta[name="robots"]', "content", noindex ? "noindex, follow" : "index, follow", {
+      tag: "meta",
+      attrs: { name: "robots" },
+    });
     upsert('meta[name="description"]', "content", description, {
       tag: "meta",
       attrs: { name: "description" },

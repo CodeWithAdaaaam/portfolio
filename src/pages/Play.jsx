@@ -173,6 +173,7 @@ export default function Play() {
         title="Play Chess — AE Agency"
         description="Play a game of chess against a Stockfish engine on the AE Agency website."
         path="/play"
+        noindex
       />
       <div className="play-header">
         <Link to="/" className="back-button" data-cursor="disable">
