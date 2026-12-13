@@ -19,11 +19,11 @@ export default function LandingSection({ children }) {
         </div>
         <div className="mobile-hero">
           <div className="mobile-hero-glow">
-            <img src="/images/logo-ae.png" alt="AE Agency logo" />
+            <img src="/images/logo-ae.png" alt="AE Agency logo" width="500" height="500" fetchPriority="high" />
           </div>
         </div>
         <div className="landing-info">
-          <h3>A</h3>
+          <h3 aria-level={2}>A</h3>
           <h2 className="landing-info-h2">
             <div className="landing-h2-1">Web Development Agency</div>
           </h2>

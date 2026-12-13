@@ -74,7 +74,7 @@ export default function ContactSection() {
             <h2>
               Designed and Developed <br /> by <span>{config.developer.fullName}</span>
             </h2>
-            <h5>
+            <h5 aria-level={3}>
               <MdCopyright /> {new Date().getFullYear()}
             </h5>
           </div>
